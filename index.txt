@@ -1,9 +1,9 @@
 World Lens
 
-News: https://world-lens.pages.dev/news
-Lifestyle: https://world-lens.pages.dev/lifestyle
-Trends: https://world-lens.pages.dev/trends
-Travel: https://world-lens.pages.dev/travel
+News: https://world-lens-newsletter.pages.dev/news
+Lifestyle: https://world-lens-newsletter.pages.dev/lifestyle
+Trends: https://world-lens-newsletter.pages.dev/trends
+Travel: https://world-lens-newsletter.pages.dev/travel
 
 Weekly Newsletter
 August 2024
@@ -12,35 +12,35 @@ Let us help you plan your next trip!
 
 World Lens Newsletter is here with articles about different countries to tell you a bit more about what's out there.
 
-Read more: https://world-lens.pages.dev/travel-planning
+Read more: https://world-lens-newsletter.pages.dev/travel-planning
 
 
 How Bosnia combines gorgeous nature with ancient architecture
 
 Bosnia is a completely underrated travel gem, with its old religious buildings set in the middle of expansive green and grey-colored landscapes.
 
-Read More: https://world-lens.pages.dev/articles/bosnia-nature-architecture
+Read More: https://world-lens-newsletter.pages.dev/articles/bosnia-nature-architecture
 
 
 Travel Items every traveler needs
 
 Whether you are a veteran traveler or preparing for your first trip, here are some of the essential items everyone should take with them to make sure they get the most out of their trips.
 
-Read More: https://world-lens.pages.dev/articles/essential-travel-items
+Read More: https://world-lens-newsletter.pages.dev/articles/essential-travel-items
 
 
 How to choose your flight company for your destination
 
 Here are some tips on how to choose the best flight company for the country you are flying to. Know what discount websites and plane companies are the best.
 
-Read More: https://world-lens.pages.dev/articles/choose-flight-company
+Read More: https://world-lens-newsletter.pages.dev/articles/choose-flight-company
 
 
-Facebook: https://world-lens.pages.dev/
-Instagram: https://world-lens.pages.dev/
-Twitter: https://world-lens.pages.dev/
-YouTube: https://world-lens.pages.dev/
+Facebook: https://world-lens-newsletter.pages.dev/
+Instagram: https://world-lens-newsletter.pages.dev/
+Twitter: https://world-lens-newsletter.pages.dev/
+YouTube: https://world-lens-newsletter.pages.dev/
 
-Usubscribe: https://world-lens.pages.dev/unsubscribe
-Settings: https://world-lens.pages.dev/settings
-Privacy: https://world-lens.pages.dev/privacy
+Usubscribe: https://world-lens-newsletter.pages.dev/unsubscribe
+Settings: https://world-lens-newsletter.pages.dev/settings
+Privacy: https://world-lens-newsletter.pages.dev/privacy
