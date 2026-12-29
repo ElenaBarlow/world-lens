@@ -1,0 +1,314 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<title>Newsletter Email</title>
+<style type="text/css">
+   body {
+     margin: 0 auto;
+     background-color: #cccccc;
+   }
+   table {
+     border-spacing: 0;
+   } 
+   td {
+     padding: 0;
+   } 
+   img {
+     border: 0;
+   } 
+   .wrapper {
+     width: 100%;
+     table-layout: fixed;
+     background-color: #cccccc;
+     padding: 15px 0 15px 0;
+   } 
+   .main {
+    box-shadow: 0 4px 6px #0000004d, 0 1px 3px #00000014;
+     margin: 0 auto;
+     width: 100%;
+     max-width: 600px;
+     border-spacing: 0;
+     background-color: #ffffff;
+     color: #000;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-size: 19px;
+     border-radius: 5px !important;
+   } 
+   .header {
+    text-align: center;
+  }
+  .header-content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  .header img {
+    max-width: 150px;
+    vertical-align: middle;
+  }
+  .header-text {
+    font-size: 35px;
+    color: black;
+    font-weight: bold;
+    vertical-align: middle;
+    padding-left: 10px;
+    padding-right: 5px;
+    display: inline-block;
+    font-family: 'Oswald', sans-serif;
+  }
+  .header-topics {
+    font-size: 19px;
+    color: #797979;
+    margin-bottom: 10px;
+  }
+  .header-topics a {
+    text-decoration: none;
+    color: #797979;
+
+  }
+ 
+   p, .header-topics {
+    font-family: "Oswald", sans-serif;
+    font-size: 15px;
+   }
+
+   .three-col-container {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0 26px;
+}
+
+.three-col {
+  flex: 1;
+  margin: 0 1%; 
+  padding: 10px 2%;
+  text-align: center;
+  background-color: #ffdab9;
+  box-sizing: border-box;
+  border-radius: 5px;
+}
+
+.three-col img {
+  max-width: 135px;
+  padding: 1%;
+}
+
+.button {
+  font-family: "Oswald", sans-serif;
+  margin-top: 5px;
+  margin-bottom: 20px;
+  padding: 5px;
+  background-color: rgb(57, 56, 56);
+  color: #ffffff;
+  border-radius: 2px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Container to hold image and blue box side by side */
+.image-blue-box-container {
+  width: 100%;
+  display: inline-block;
+}
+
+/* General styling */
+.blue-box {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background-color: #7ce3df;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 3px;
+}
+
+/* General styling */
+.blue-box-header {
+  font-size: 25px;
+}
+
+@media screen and (max-width: 600px) {
+  .three-col-container {
+    display: inline-block;
+  }
+
+  .three-col {
+    margin-bottom: 15px;
+  }
+
+  .three-col:last-child {
+    margin-bottom: 0;
+  }
+
+  .image-blue-box-container {
+    flex-direction: column; 
+    align-items: center;
+  }
+
+  .blue-box {
+    width: 80%; 
+    margin: 0 auto; 
+    padding: 5px; 
+    font-size: 16px; 
+  }
+
+  .blue-box-button {
+    padding: 3px;
+    font-size: 16px; 
+  } 
+
+  .blue-box-header {
+    font-size: 20px;
+    margin-top: 9px;
+  }
+}
+  
+</style>
+</head>
+<body>
+   <center class="wrapper">
+      <table class="main" align="center">
+         
+        <tr>
+          <td class="header">
+            <div class="header-content">
+              <span class="header-text">World Lens</span>
+              <img src="img/world.png" alt="Your Logo" width="39">
+            </div>
+          </td>
+        </tr> 
+          
+        <tr>
+            <td>
+              <table width="100%">
+                <tr>
+                  <td style="text-align: center;">
+                    <div class="header-topics">
+                      <a href="#"><span>News</span></a>
+                      <a href="#"><span style="padding-left: 50px;">Lifestyle</span></a>
+                      <a href="#"><span style="padding-left: 50px;">Trends</span></a>
+                      <a href="#"><span style="padding-left: 50px;">Travel</span></a>
+                    </div>
+                    <div style="border: #ccc solid 1px; max-width:90%; margin: 0 auto;"></div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr> 
+
+          <tr>
+            <td>
+              <table width="100%">
+                 <tr>
+                   <td style="text-align: center;">
+                     <p style="font-weight: bold; font-size: 35px; margin-top: 20px;">Weekly Newsletter</p>
+                     <p style="font-weight: bold; color: #797979; margin-top: -40px; margin-bottom: 30px; font-size: 20px;">August 2024</p>
+                   </td>
+                 </tr>
+              </table>
+            </td>
+          </tr>
+          
+          <tr>
+            <td>
+              <table width="100%">
+                <tr>
+                  <td style="padding-bottom: 30px;">
+                    <table class="image-blue-box-container">
+                      <tr>
+                        <!-- Image Column -->
+                        <td style="font-weight: bold; font-size: 35px; text-align: center;">
+                          <img src="img/home-img.jpeg" alt="" style="max-width: 100%; height: auto;">
+                        </td>
+                        <!-- Text Column -->
+                        <td style="vertical-align: bottom;">
+                          <table>
+                            <tr>
+                              <td class="blue-box">
+                                <p style="font-weight: bold;" class="blue-box-header">Let us help you plan your next trip!</p>
+                                <p>World Lens Newsletter is here with articles about different countries to tell you a bit more about what's out there.</p>
+                                <a class="button blue-box-button" href="#">Read more</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>  
+
+          <td>
+            <div class="three-col-container">
+              <div class="three-col">
+                <img src="img/bosnia2.jpeg" style="border-radius: 5px;" alt="bosnia">
+                <p><strong>How Bosnia combines gorgeous nature with ancient architecture</strong></p>
+                <p>Bosnia is a completely underrated travel gem, with its old religious buildings set in the middle of expansive green and grey-colored landscapes.</p>
+                <div class="button-holder">
+                  <a href="#" class="button" target="_blank">Read More</a>
+                </div>
+              </div>
+              <div class="three-col">
+                <img src="img/stuff.jpeg" style="border-radius: 5px;"  alt="travel-items">
+                <p><strong>Travel Items every traveler needs</strong></p>
+                <p>Whether you are a veteran traveler or preparing for your first trip, here are some of the essential items everyone should take with them to make sure they get the most out of their trips.</p>
+                <div class="button-holder">
+                  <a href="#" class="button" target="_blank">Read More</a>
+                </div>
+              </div>
+              <div class="three-col">
+                <img src="img/plane2.jpeg" style="border-radius: 5px;" alt="plane">
+                <p><strong>How to choose your flight company for your destination</strong></p>
+                <p>Here are some tips on how to choose the best flight company for the country you are flying to. Know what discount websites and plane companies are the best.</p>
+                <div class="button-holder">
+                  <a href="#" class="button" target="_blank">Read More</a>
+                </div>
+              </div>
+            </div>
+          </td>
+          
+
+        
+          <tr>
+            <td>
+              <table width="100%">
+                <tr>
+                  <td style="text-align: center; padding-top: 30px;" class="so">
+                    <a href=""><img src="img/facebook-grey.png" alt="facebook" width="32"></a>
+                    <a href=""><img src="img/instagram-grey.png" alt="instagram" width="32" style="padding-left: 15px;"></a>
+                    <a href=""><img src="img/twitter-grey.png" alt="twitter" width="32" style="padding-left: 15px;"></a>
+                    <a href=""><img src="img/youtube-grey.png" alt="youtube" width="32" style="padding-left: 15px;"></a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr> 
+          
+          <tr>
+            <td>
+              <table width="100%">
+                <tr>
+                  <td style="text-align: center; padding-bottom: 30px; padding-top: 10px;" class="header-topics">
+                    <a href=""><span>Usubscribe</span></a>
+                    <a href=""><span style="padding-left: 15px;">Settings</span></a>
+                    <a href=""><span style="padding-left: 15px;">Privacy</span></a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          
+
+      </table>
+   </center>
+</body>
+</html> 
