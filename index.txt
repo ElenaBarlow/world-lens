@@ -41,6 +41,6 @@ Instagram: https://world-lens-newsletter.pages.dev/
 Twitter: https://world-lens-newsletter.pages.dev/
 YouTube: https://world-lens-newsletter.pages.dev/
 
-Usubscribe: https://world-lens-newsletter.pages.dev/unsubscribe
+Unsubscribe: https://world-lens-newsletter.pages.dev/unsubscribe
 Settings: https://world-lens-newsletter.pages.dev/settings
 Privacy: https://world-lens-newsletter.pages.dev/privacy
