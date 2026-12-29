@@ -3,312 +3,229 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-<title>Newsletter Email</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+<title>World Lens | Weekly Newsletter</title>
 <style type="text/css">
-   body {
-     margin: 0 auto;
-     background-color: #cccccc;
-   }
-   table {
-     border-spacing: 0;
-   } 
-   td {
-     padding: 0;
-   } 
-   img {
-     border: 0;
-   } 
-   .wrapper {
-     width: 100%;
-     table-layout: fixed;
-     background-color: #cccccc;
-     padding: 15px 0 15px 0;
-   } 
-   .main {
-    box-shadow: 0 4px 6px #0000004d, 0 1px 3px #00000014;
-     margin: 0 auto;
-     width: 100%;
-     max-width: 600px;
-     border-spacing: 0;
-     background-color: #ffffff;
-     color: #000;
-     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-     font-size: 19px;
-     border-radius: 5px !important;
-   } 
-   .header {
-    text-align: center;
+@media only screen and (max-width: 600px) {
+  .main {
+    width: 100% !important;
   }
-  .header-content {
-    padding-top: 20px;
-    padding-bottom: 20px;
-    display: inline-block;
-    vertical-align: middle;
+  .stack-column {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
-  .header img {
-    max-width: 150px;
-    vertical-align: middle;
+  .hero-image {
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
   }
-  .header-text {
-    font-size: 35px;
-    color: black;
-    font-weight: bold;
-    vertical-align: middle;
-    padding-left: 10px;
-    padding-right: 5px;
-    display: inline-block;
-    font-family: 'Oswald', sans-serif;
+  .card-edge {
+    display: none !important;
+    width: 0 !important;
   }
-  .header-topics {
-    font-size: 19px;
-    color: #797979;
-    margin-bottom: 10px;
+  .card-gap {
+    display: block !important;
+    width: 100% !important;
+    height: 15px !important;
+    font-size: 0 !important;
+    line-height: 0 !important;
   }
-  .header-topics a {
-    text-decoration: none;
-    color: #797979;
-
-  }
- 
-   p, .header-topics {
-    font-family: "Oswald", sans-serif;
-    font-size: 15px;
-   }
-
-   .three-col-container {
-  display: flex;
-  justify-content: space-between;
-  margin: 10px 0 26px;
-}
-
-.three-col {
-  flex: 1;
-  margin: 0 1%; 
-  padding: 10px 2%;
-  text-align: center;
-  background-color: #ffdab9;
-  box-sizing: border-box;
-  border-radius: 5px;
-}
-
-.three-col img {
-  max-width: 135px;
-  padding: 1%;
-}
-
-.button {
-  font-family: "Oswald", sans-serif;
-  margin-top: 5px;
-  margin-bottom: 20px;
-  padding: 5px;
-  background-color: rgb(57, 56, 56);
-  color: #ffffff;
-  border-radius: 2px;
-  text-decoration: none;
-  display: inline-block;
-}
-
-/* Container to hold image and blue box side by side */
-.image-blue-box-container {
-  width: 100%;
-  display: inline-block;
-}
-
-/* General styling */
-.blue-box {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  background-color: #7ce3df;
-  padding-left: 10px;
-  padding-right: 10px;
-  border-radius: 3px;
-}
-
-/* General styling */
-.blue-box-header {
-  font-size: 25px;
-}
-
-@media screen and (max-width: 600px) {
-  .three-col-container {
-    display: inline-block;
-  }
-
-  .three-col {
-    margin-bottom: 15px;
-  }
-
-  .three-col:last-child {
-    margin-bottom: 0;
-  }
-
-  .image-blue-box-container {
-    flex-direction: column; 
-    align-items: center;
-  }
-
-  .blue-box {
-    width: 80%; 
-    margin: 0 auto; 
-    padding: 5px; 
-    font-size: 16px; 
-  }
-
-  .blue-box-button {
-    padding: 3px;
-    font-size: 16px; 
-  } 
-
-  .blue-box-header {
-    font-size: 20px;
-    margin-top: 9px;
+  .card-cell {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
-  
 </style>
 </head>
-<body>
-   <center class="wrapper">
-      <table class="main" align="center">
-         
-        <tr>
-          <td class="header">
-            <div class="header-content">
-              <span class="header-text">World Lens</span>
-              <img src="img/world.png" alt="Your Logo" width="39">
-            </div>
-          </td>
-        </tr> 
-          
-        <tr>
-            <td>
-              <table width="100%">
-                <tr>
-                  <td style="text-align: center;">
-                    <div class="header-topics">
-                      <a href="#"><span>News</span></a>
-                      <a href="#"><span style="padding-left: 50px;">Lifestyle</span></a>
-                      <a href="#"><span style="padding-left: 50px;">Trends</span></a>
-                      <a href="#"><span style="padding-left: 50px;">Travel</span></a>
-                    </div>
-                    <div style="border: #ccc solid 1px; max-width:90%; margin: 0 auto;"></div>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr> 
+<body style="margin:0;padding:0;background-color:#cccccc;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#cccccc" style="border-collapse:collapse;background-color:#cccccc;margin:0;padding:0;width:100%;">
+  <tr>
+    <td align="center" style="padding:15px 0;">
 
-          <tr>
-            <td>
-              <table width="100%">
-                 <tr>
-                   <td style="text-align: center;">
-                     <p style="font-weight: bold; font-size: 35px; margin-top: 20px;">Weekly Newsletter</p>
-                     <p style="font-weight: bold; color: #797979; margin-top: -40px; margin-bottom: 30px; font-size: 20px;">August 2024</p>
-                   </td>
-                 </tr>
-              </table>
-            </td>
-          </tr>
-          
-          <tr>
-            <td>
-              <table width="100%">
-                <tr>
-                  <td style="padding-bottom: 30px;">
-                    <table class="image-blue-box-container">
-                      <tr>
-                        <!-- Image Column -->
-                        <td style="font-weight: bold; font-size: 35px; text-align: center;">
-                          <img src="img/home-img.jpeg" alt="" style="max-width: 100%; height: auto;">
-                        </td>
-                        <!-- Text Column -->
-                        <td style="vertical-align: bottom;">
-                          <table>
-                            <tr>
-                              <td class="blue-box">
-                                <p style="font-weight: bold;" class="blue-box-header">Let us help you plan your next trip!</p>
-                                <p>World Lens Newsletter is here with articles about different countries to tell you a bit more about what's out there.</p>
-                                <a class="button blue-box-button" href="#">Read more</a>
-                              </td>
-                            </tr>
-                          </table>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr>  
-
+      <!--[if mso]>
+      <table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0">
+        <tr>
           <td>
-            <div class="three-col-container">
-              <div class="three-col">
-                <img src="img/bosnia2.jpeg" style="border-radius: 5px;" alt="bosnia">
-                <p><strong>How Bosnia combines gorgeous nature with ancient architecture</strong></p>
-                <p>Bosnia is a completely underrated travel gem, with its old religious buildings set in the middle of expansive green and grey-colored landscapes.</p>
-                <div class="button-holder">
-                  <a href="#" class="button" target="_blank">Read More</a>
-                </div>
-              </div>
-              <div class="three-col">
-                <img src="img/stuff.jpeg" style="border-radius: 5px;"  alt="travel-items">
-                <p><strong>Travel Items every traveler needs</strong></p>
-                <p>Whether you are a veteran traveler or preparing for your first trip, here are some of the essential items everyone should take with them to make sure they get the most out of their trips.</p>
-                <div class="button-holder">
-                  <a href="#" class="button" target="_blank">Read More</a>
-                </div>
-              </div>
-              <div class="three-col">
-                <img src="img/plane2.jpeg" style="border-radius: 5px;" alt="plane">
-                <p><strong>How to choose your flight company for your destination</strong></p>
-                <p>Here are some tips on how to choose the best flight company for the country you are flying to. Know what discount websites and plane companies are the best.</p>
-                <div class="button-holder">
-                  <a href="#" class="button" target="_blank">Read More</a>
-                </div>
-              </div>
-            </div>
+      <![endif]-->
+
+      <table role="presentation" class="main" align="center" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:100%;max-width:600px;border-collapse:separate;border-spacing:0;background-color:#ffffff;color:#000000;font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;font-size:19px;border-radius:5px;box-shadow:0 4px 6px rgba(0,0,0,0.30),0 1px 3px rgba(0,0,0,0.08);">
+        <tr>
+          <td style="padding:0;">
+
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;">
+              <tr>
+                <td align="center" style="padding:20px 10px;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:collapse;margin:0 auto;">
+                    <tr>
+                      <td valign="middle" style="font-family:'Oswald', Arial, sans-serif;font-size:35px;line-height:52px;mso-line-height-rule:exactly;font-weight:bold;color:#000000;padding:0 5px 0 10px;">World Lens</td>
+                      <td width="4" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td valign="middle" width="39" style="font-size:0;line-height:0;">
+                        <img src="https://world-lens.pages.dev/img/world.png" alt="Your Logo" width="39" height="39" style="display:block;border:0;outline:none;text-decoration:none;width:39px;height:39px;" />
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td align="center" style="padding:0 10px 10px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:collapse;margin:0 auto;">
+                    <tr>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/news" style="color:#797979;text-decoration:none;">News</a></td>
+                      <td width="50" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/lifestyle" style="color:#797979;text-decoration:none;">Lifestyle</a></td>
+                      <td width="50" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/trends" style="color:#797979;text-decoration:none;">Trends</a></td>
+                      <td width="50" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/travel" style="color:#797979;text-decoration:none;">Travel</a></td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td align="center" style="padding:0;">
+                  <table role="presentation" width="90%" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:collapse;width:90%;margin:0 auto;">
+                    <tr>
+                      <td height="1" style="height:1px;border-top:1px solid #cccccc;font-size:0;line-height:0;">&nbsp;</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td align="center" style="padding:20px 10px 30px;font-family:'Oswald', Arial, sans-serif;color:#000000;">
+                  <div style="font-family:'Oswald', Arial, sans-serif;font-size:35px;line-height:52px;mso-line-height-rule:exactly;font-weight:bold;color:#000000;">Weekly Newsletter</div>
+                  <div style="margin-top:-5px;font-family:'Oswald', Arial, sans-serif;font-size:20px;line-height:30px;mso-line-height-rule:exactly;font-weight:bold;color:#797979;">August 2024</div>
+                </td>
+              </tr>
+
+              <tr>
+                <td style="padding:0 0 30px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;table-layout:fixed;">
+                    <tr>
+                      <td class="stack-column hero-photo-cell" width="270" valign="bottom" style="width:270px;font-size:0;line-height:0;padding:0;">
+                        <img class="hero-image" src="https://world-lens.pages.dev/img/home-img.jpeg" alt="" width="270" height="278" style="display:block;border:0;outline:none;text-decoration:none;width:270px;max-width:270px;height:auto;" />
+                      </td>
+                      <td class="stack-column hero-text-cell" width="330" valign="bottom" style="width:330px;padding:0;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#7ce3df" style="border-collapse:separate;border-spacing:0;width:100%;background-color:#7ce3df;border-radius:3px;">
+                          <tr>
+                            <td style="padding:0 10px 20px;background-color:#7ce3df;border-radius:3px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;color:#000000;">
+                              <p style="margin:25px 0;font-family:'Oswald', Arial, sans-serif;font-size:25px;line-height:37px;mso-line-height-rule:exactly;font-weight:bold;color:#000000;">Let us help you plan your next trip!</p>
+                              <p style="margin:15px 0;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;">World Lens Newsletter is here with articles about different countries to tell you a bit more about what's out there.</p>
+                              <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="left" style="border-collapse:separate;border-spacing:0;margin:5px 0 0;">
+                                <tr>
+                                  <td bgcolor="#393838" style="padding:5px;background-color:#393838;border-radius:2px;">
+                                    <a href="https://world-lens.pages.dev/travel-planning" style="font-family:'Oswald', Arial, sans-serif;font-size:19px;line-height:28px;mso-line-height-rule:exactly;color:#ffffff;text-decoration:none;display:block;">Read more</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td style="padding:10px 0 26px;">
+                  <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;width:100%;table-layout:fixed;">
+                    <tr>
+                      <td class="card-edge" width="6" style="width:6px;font-size:0;line-height:0;">&nbsp;</td>
+                      <td class="card-cell" width="188" valign="top" bgcolor="#ffdab9" style="width:188px;box-sizing:border-box;padding:10px 12px 30px;text-align:center;background-color:#ffdab9;border-radius:5px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;color:#000000;">
+                        <img src="https://world-lens.pages.dev/img/bosnia2.jpeg" alt="bosnia" width="138" height="104" style="display:inline;border:0;outline:none;text-decoration:none;width:138px;max-width:138px;height:auto;border-radius:5px;" />
+                        <p style="margin:15px 0;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;"><strong>How Bosnia combines gorgeous nature with ancient architecture</strong></p>
+                        <p style="margin:15px 0 20px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;">Bosnia is a completely underrated travel gem, with its old religious buildings set in the middle of expansive green and grey-colored landscapes.</p>
+                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:separate;border-spacing:0;margin:10px auto 0;">
+                          <tr>
+                            <td bgcolor="#393838" style="padding:5px;background-color:#393838;border-radius:2px;">
+                              <a href="https://world-lens.pages.dev/articles/bosnia-nature-architecture" target="_blank" style="font-family:'Oswald', Arial, sans-serif;font-size:19px;line-height:28px;mso-line-height-rule:exactly;color:#ffffff;text-decoration:none;display:block;">Read More</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td class="card-gap" width="12" style="width:12px;font-size:0;line-height:0;">&nbsp;</td>
+                      <td class="card-cell" width="188" valign="top" bgcolor="#ffdab9" style="width:188px;box-sizing:border-box;padding:10px 12px 30px;text-align:center;background-color:#ffdab9;border-radius:5px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;color:#000000;">
+                        <img src="https://world-lens.pages.dev/img/stuff.jpeg" alt="travel-items" width="138" height="104" style="display:inline;border:0;outline:none;text-decoration:none;width:138px;max-width:138px;height:auto;border-radius:5px;" />
+                        <p style="margin:15px 0;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;"><strong>Travel Items every traveler needs</strong></p>
+                        <p style="margin:15px 0 20px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;">Whether you are a veteran traveler or preparing for your first trip, here are some of the essential items everyone should take with them to make sure they get the most out of their trips.</p>
+                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:separate;border-spacing:0;margin:10px auto 0;">
+                          <tr>
+                            <td bgcolor="#393838" style="padding:5px;background-color:#393838;border-radius:2px;">
+                              <a href="https://world-lens.pages.dev/articles/essential-travel-items" target="_blank" style="font-family:'Oswald', Arial, sans-serif;font-size:19px;line-height:28px;mso-line-height-rule:exactly;color:#ffffff;text-decoration:none;display:block;">Read More</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td class="card-gap" width="12" style="width:12px;font-size:0;line-height:0;">&nbsp;</td>
+                      <td class="card-cell" width="188" valign="top" bgcolor="#ffdab9" style="width:188px;box-sizing:border-box;padding:10px 12px 30px;text-align:center;background-color:#ffdab9;border-radius:5px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;color:#000000;">
+                        <img src="https://world-lens.pages.dev/img/plane2.jpeg" alt="plane" width="138" height="104" style="display:inline;border:0;outline:none;text-decoration:none;width:138px;max-width:138px;height:auto;border-radius:5px;" />
+                        <p style="margin:15px 0;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;"><strong>How to choose your flight company for your destination</strong></p>
+                        <p style="margin:15px 0 20px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;color:#000000;">Here are some tips on how to choose the best flight company for the country you are flying to. Know what discount websites and plane companies are the best.</p>
+                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:separate;border-spacing:0;margin:10px auto 0;">
+                          <tr>
+                            <td bgcolor="#393838" style="padding:5px;background-color:#393838;border-radius:2px;">
+                              <a href="https://world-lens.pages.dev/articles/choose-flight-company" target="_blank" style="font-family:'Oswald', Arial, sans-serif;font-size:19px;line-height:28px;mso-line-height-rule:exactly;color:#ffffff;text-decoration:none;display:block;">Read More</a>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                      <td class="card-edge" width="6" style="width:6px;font-size:0;line-height:0;">&nbsp;</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td align="center" style="padding:30px 10px 10px;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:collapse;margin:0 auto;">
+                    <tr>
+                      <td width="32" style="font-size:0;line-height:0;"><a href="https://world-lens.pages.dev/" style="text-decoration:none;"><img src="https://world-lens.pages.dev/img/facebook-grey.png" alt="facebook" width="32" height="32" style="display:block;border:0;outline:none;text-decoration:none;width:32px;height:32px;" /></a></td>
+                      <td width="15" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td width="32" style="font-size:0;line-height:0;"><a href="https://world-lens.pages.dev/" style="text-decoration:none;"><img src="https://world-lens.pages.dev/img/instagram-grey.png" alt="instagram" width="32" height="32" style="display:block;border:0;outline:none;text-decoration:none;width:32px;height:32px;" /></a></td>
+                      <td width="15" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td width="32" style="font-size:0;line-height:0;"><a href="https://world-lens.pages.dev/" style="text-decoration:none;"><img src="https://world-lens.pages.dev/img/twitter-grey.png" alt="twitter" width="32" height="32" style="display:block;border:0;outline:none;text-decoration:none;width:32px;height:32px;" /></a></td>
+                      <td width="15" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td width="32" style="font-size:0;line-height:0;"><a href="https://world-lens.pages.dev/" style="text-decoration:none;"><img src="https://world-lens.pages.dev/img/youtube-grey.png" alt="youtube" width="32" height="32" style="display:block;border:0;outline:none;text-decoration:none;width:32px;height:32px;" /></a></td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <tr>
+                <td align="center" style="padding:0 10px 30px;font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;">
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="border-collapse:collapse;margin:0 auto;">
+                    <tr>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/unsubscribe" style="color:#797979;text-decoration:none;">Usubscribe</a></td>
+                      <td width="15" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/settings" style="color:#797979;text-decoration:none;">Settings</a></td>
+                      <td width="15" style="font-size:0;line-height:0;">&nbsp;</td>
+                      <td style="font-family:'Oswald', Arial, sans-serif;font-size:15px;line-height:22px;mso-line-height-rule:exactly;"><a href="https://world-lens.pages.dev/privacy" style="color:#797979;text-decoration:none;">Privacy</a></td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+
           </td>
-          
-
-        
-          <tr>
-            <td>
-              <table width="100%">
-                <tr>
-                  <td style="text-align: center; padding-top: 30px;" class="so">
-                    <a href=""><img src="img/facebook-grey.png" alt="facebook" width="32"></a>
-                    <a href=""><img src="img/instagram-grey.png" alt="instagram" width="32" style="padding-left: 15px;"></a>
-                    <a href=""><img src="img/twitter-grey.png" alt="twitter" width="32" style="padding-left: 15px;"></a>
-                    <a href=""><img src="img/youtube-grey.png" alt="youtube" width="32" style="padding-left: 15px;"></a>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr> 
-          
-          <tr>
-            <td>
-              <table width="100%">
-                <tr>
-                  <td style="text-align: center; padding-bottom: 30px; padding-top: 10px;" class="header-topics">
-                    <a href=""><span>Usubscribe</span></a>
-                    <a href=""><span style="padding-left: 15px;">Settings</span></a>
-                    <a href=""><span style="padding-left: 15px;">Privacy</span></a>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-          
-
+        </tr>
       </table>
-   </center>
+
+      <!--[if mso]>
+          </td>
+        </tr>
+      </table>
+      <![endif]-->
+
+    </td>
+  </tr>
+</table>
 </body>
-</html> 
+</html>
